@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Weather App</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="light">
+
+<div class="container">
+
+<h1>Weather App</h1>
+
+<button class="theme-toggle" onclick="toggleMode()">
+<span id="themeIcon">🌙</span>
+</button>
+
+<div class="search-box">
+
+<input type="text" id="city" placeholder="Enter city name">
+
+<button onclick="getWeather()">Search</button>
+
+</div>
+
+<div class="weather-card">
+
+<h2 id="cityName">City</h2>
+
+<h1 id="temp">--°C</h1>
+
+<p id="condition">Weather</p>
+
+<div class="weather-details">
+
+<div class="detail">
+<span>Humidity</span>
+<p id="humidity">--</p>
+</div>
+
+<div class="detail">
+<span>Wind</span>
+<p id="wind">--</p>
+</div>
+
+<div class="detail">
+<span>AQI</span>
+<p id="aqi">--</p>
+</div>
+
+<div class="detail">
+<span>Sunrise</span>
+<p id="sunrise">--</p>
+</div>
+
+<div class="detail">
+<span>Sunset</span>
+<p id="sunset">--</p>
+</div>
+
+</div>
+
+</div>
+
+<div class="forecast-container">
+
+<h2>5 Day Forecast</h2>
+
+<div class="forecast" id="forecast"></div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
